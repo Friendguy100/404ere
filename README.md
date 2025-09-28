@@ -1,0 +1,2 @@
+# 404ere
+blooket hacks
